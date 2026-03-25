@@ -1,0 +1,20 @@
+{
+  "node": {
+    "403c8d0061c10b172677e70d4f904dfaac7b26c864": {
+      "workers": {
+        "app/home/ai/page": {
+          "moduleId": "[project]/.next-internal/server/app/home/ai/page/actions.js { ACTIONS_MODULE0 => \"[project]/util/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "processarPrompt",
+          "filename": "util/actions.ts"
+        }
+      },
+      "layer": {
+        "app/home/ai/page": "action-browser"
+      },
+      "exportedName": "processarPrompt",
+      "filename": "util/actions.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,22 @@
+{
+  "/(landing)/docs/page": "app/(landing)/docs/page.js",
+  "/(landing)/page": "app/(landing)/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/auth/register/page": "app/auth/register/page.js",
+  "/createtamplete/page": "app/createtamplete/page.js",
+  "/home/ai/page": "app/home/ai/page.js",
+  "/home/analizar/page": "app/home/analizar/page.js",
+  "/home/conexao/page": "app/home/conexao/page.js",
+  "/home/configuracao/page": "app/home/configuracao/page.js",
+  "/home/consultas/page": "app/home/consultas/page.js",
+  "/home/historico/page": "app/home/historico/page.js",
+  "/home/ocr/page": "app/home/ocr/page.js",
+  "/home/page": "app/home/page.js",
+  "/home/tabelas/page": "app/home/tabelas/page.js",
+  "/home/test/page": "app/home/test/page.js",
+  "/home/tester/page": "app/home/tester/page.js",
+  "/referencia/page": "app/referencia/page.js",
+  "/task/page": "app/task/page.js"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "executavel-frontend",
+  "version": "1.0.0",
+  "description": "Desktop app com Electron + Next + Backend embutido",
+  "main": "electron/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "desktop:build": "electron-builder"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "next": "^16.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "wait-on": "^9.0.4"
+  },
+  "devDependencies": {
+    "electron": "^41.0.3",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.dbmanagement.app",
+    "productName": "DB Management",
+    "asar": true,
+    "asarUnpack": [
+      "**/*.exe",
+      "**/*.dll"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "electron/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "frontend/.next/standalone",
+        "to": "frontend"
+      },
+      {
+        "from": "frontend/.next/static",
+        "to": "frontend/.next/static"
+      },
+      {
+        "from": "frontend/public",
+        "to": "frontend/public"
+      },
+      {
+        "from": "backend/dist",
+        "to": "backend/dist"
+      },
+      {
+        "from": ".env",
+        "to": ".env"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "forceCodeSigning": false
+  }
+}

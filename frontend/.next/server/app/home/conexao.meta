@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/home/layout,_N_T_/home/conexao/layout,_N_T_/home/conexao/page,_N_T_/home/conexao"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/home/conexao/__PAGE__",
+    "/home/conexao",
+    "/home",
+    "/_index",
+    "/_head"
+  ]
+}

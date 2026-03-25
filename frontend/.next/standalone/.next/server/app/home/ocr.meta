@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/home/layout,_N_T_/home/ocr/layout,_N_T_/home/ocr/page,_N_T_/home/ocr"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/home/ocr/__PAGE__",
+    "/home/ocr",
+    "/home",
+    "/_index",
+    "/_head"
+  ]
+}

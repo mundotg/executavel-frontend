@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/home/layout,_N_T_/home/consultas/layout,_N_T_/home/consultas/page,_N_T_/home/consultas"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/home/consultas/__PAGE__",
+    "/home/consultas",
+    "/home",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,50 @@
+# =========================
+# 📦 Dependências (Node.js)
+# =========================
+node_modules/
+.pnp
+.pnp.js
+
+# =========================
+# 🗄️ Banco de Dados Local
+# =========================
+# É fundamental ignorar o banco de dados para não sobrescrever 
+# dados de produção ou vazar informações sensíveis do ambiente local.
+gestordb.db
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# 🗑️ Arquivos Temporários e Relatórios
+# =========================
+# Ignora a pasta de relatórios temporários gerados pelo sistema
+temp_reports/
+
+# =========================
+# ⚙️ Builds e Logs (Electron / Frontend)
+# =========================
+dist/
+build/
+out/
+release/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# 🐍 Python / Backend (Caso o seu backend seja Python)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# =========================
+# 💻 Arquivos do Sistema Operacional
+# =========================
+.DS_Store
+Thumbs.db

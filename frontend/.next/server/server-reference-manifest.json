@@ -1,0 +1,18 @@
+{
+  "node": {
+    "401179ac90c3c9f25538ab59c23cbd62b114c9637a": {
+      "workers": {
+        "app/home/ai/page": {
+          "moduleId": 61902,
+          "async": false,
+          "exportedName": "processarPrompt",
+          "filename": "util/actions.ts"
+        }
+      },
+      "filename": "util/actions.ts",
+      "exportedName": "processarPrompt"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "LjGAY4QKJc2zKPcZuIMgbTSDMxpw9GDPmmfOJ9rv488="
+}

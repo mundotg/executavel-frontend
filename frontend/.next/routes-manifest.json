@@ -1,0 +1,165 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/auth/login",
+      "regex": "^/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/login(?:/)?$"
+    },
+    {
+      "page": "/auth/register",
+      "regex": "^/auth/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/register(?:/)?$"
+    },
+    {
+      "page": "/createtamplete",
+      "regex": "^/createtamplete(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/createtamplete(?:/)?$"
+    },
+    {
+      "page": "/docs",
+      "regex": "^/docs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/docs(?:/)?$"
+    },
+    {
+      "page": "/home",
+      "regex": "^/home(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home(?:/)?$"
+    },
+    {
+      "page": "/home/ai",
+      "regex": "^/home/ai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/ai(?:/)?$"
+    },
+    {
+      "page": "/home/analizar",
+      "regex": "^/home/analizar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/analizar(?:/)?$"
+    },
+    {
+      "page": "/home/conexao",
+      "regex": "^/home/conexao(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/conexao(?:/)?$"
+    },
+    {
+      "page": "/home/configuracao",
+      "regex": "^/home/configuracao(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/configuracao(?:/)?$"
+    },
+    {
+      "page": "/home/consultas",
+      "regex": "^/home/consultas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/consultas(?:/)?$"
+    },
+    {
+      "page": "/home/historico",
+      "regex": "^/home/historico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/historico(?:/)?$"
+    },
+    {
+      "page": "/home/ocr",
+      "regex": "^/home/ocr(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/ocr(?:/)?$"
+    },
+    {
+      "page": "/home/tabelas",
+      "regex": "^/home/tabelas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/tabelas(?:/)?$"
+    },
+    {
+      "page": "/home/test",
+      "regex": "^/home/test(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/test(?:/)?$"
+    },
+    {
+      "page": "/home/tester",
+      "regex": "^/home/tester(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home/tester(?:/)?$"
+    },
+    {
+      "page": "/referencia",
+      "regex": "^/referencia(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/referencia(?:/)?$"
+    },
+    {
+      "page": "/task",
+      "regex": "^/task(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/task(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
